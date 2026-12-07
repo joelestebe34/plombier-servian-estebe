@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESTEBE Joël - Plombier Chauffagiste à Servian (34290)</title>
+  <meta name="description" content="Estebe Joël, plombier chauffagiste à Servian et alentours (Béziers, Pézenas, Agde). Installation, dépannage, chauffage, salle de bain, ramonage et adoucisseur. Devis gratuit au 06 89 57 75 92." />
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#072D61',
+              primary: '#0A3D7C',
+              light: '#0F4C9C',
+              accent: '#F97316',
+              accentHover: '#EA580C',
+              cyan: '#38BDF8'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --brand-dark: #072D61;
+      --brand-primary: #0A3D7C;
+      --brand-light: #0F4C9C;
+      --brand-accent: #F97316;
+      --brand-accent-hover: #EA580C;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #0F172A;
+    }
+
+    html, body {
+      height: auto !important;
+      min-height: 0 !important;
+      overflow-x: hidden;
+      overflow-y: visible !important;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand-primary) 55%, var(--brand-light) 100%);
+    }
+
+    /* Surbrillance temporaire lorsqu'une catégorie ou le formulaire est ciblé */
+    .service-highlight {
+      outline: 3px solid var(--brand-accent) !important;
+      box-shadow: 0 20px 25px -5px rgba(249, 115, 22, 0.28), 0 8px 10px -6px rgba(249, 115, 22, 0.2) !important;
+      transform: translateY(-4px);
+    }
+
+    /* Animation douce de la carte de visite */
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .animate-card {
+      animation: floatCard 6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body id="accueil" class="bg-white antialiased selection:bg-orange-500 selection:text-white pb-20 sm:pb-0">
+
+  <!-- ===================================================================== -->
+  <!-- 1. BANNIÈRE DE NAVIGATION PERMANENTE (HEADER STICKY TOP-0 Z-50)       -->
+  <!-- ===================================================================== -->
+  <header id="site-header" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-2">
+        
+        <!-- Logo Gauche : Logo officiel -->
+        <div class="flex items-center gap-2.5 sm:gap-3 group min-w-0">
+          <a href="#accueil" onclick="navigateToSection('accueil', event)" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-white border border-slate-200 flex items-center justify-center shadow-sm overflow-hidden shrink-0 transition-transform group-hover:scale-105" title="Logo Estebe Joël">
+            <svg class="w-10 h-10 sm:w-11 sm:h-11 p-0.5 pointer-events-none" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="logoBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0284C7"/>
+                  <stop offset="100%" stop-color="#072D61"/>
+                </linearGradient>
+                <linearGradient id="logoOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FB923C"/>
+                  <stop offset="100%" stop-color="#EA580C"/>
+                </linearGradient>
+              </defs>
+              <path d="M23 38C13 51 9 69 14 86C16 92 19 97 23 102" stroke="url(#logoBlue)" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M87 28C104 41 112 64 106 86C104 92 101 97 97 102" stroke="url(#logoOrange)" stroke-width="5.5" stroke-linecap="round"/>
+              <path d="M22 54L60 22L92 48" stroke="#1E293B" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M32 45V30H41V38" fill="#1E293B"/>
+              <rect x="29" y="27" width="15" height="4" rx="1.5" fill="#1E293B"/>
+              <rect x="52" y="42" width="6.5" height="6.5" rx="1" fill="#1E293B"/>
+              <rect x="61.5" y="42" width="6.5" height="6.5" rx="1" fill="#1E293B"/>
+              <rect x="52" y="51.5" width="6.5" height="6.5" rx="1" fill="#1E293B"/>
+              <rect x="61.5" y="51.5" width="6.5" height="6.5" rx="1" fill="#1E293B"/>
+              <path d="M42 54C42 54 27 72 27 84C27 92.3 33.7 99 42 99C50.3 99 57 92.3 57 84C57 72 42 54 42 54Z" fill="url(#logoBlue)"/>
+              <path d="M34 83C34 88 37.5 92 42 93" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+              <path d="M77 48C77 48 63 65 63 81C63 91 70 98 79 99C88 98 95 91 95 81C95 69 86 58 84 56C84 61 81 64 81 64C81 64 82 55 77 48Z" fill="url(#logoOrange)"/>
+              <path d="M78 73C78 73 72 80 72 87C72 92 75 95 79 96C83 95 86 92 86 87C86 81 78 73 78 73Z" fill="#FEF3C7"/>
+            </svg>
+          </a>
+
+          <a href="#accueil" onclick="navigateToSection('accueil', event)" class="flex flex-col focus:outline-none truncate">
+            <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight leading-none truncate" style="color: var(--brand-dark);">ESTEBE <span style="color: #65A30D;">Joël</span></span>
+            <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-slate-600 mt-1 truncate">Plombier • Chauffagiste</span>
+          </a>
+        </div>
+
+        <!-- Navigation Centre (Desktop) -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+          <a href="#accueil" onclick="navigateToSection('accueil', event)" class="hover:text-orange-600 transition-colors">Accueil</a>
+          <a href="#carte-visite" onclick="navigateToSection('carte-visite', event)" class="hover:text-orange-600 transition-colors">Carte de visite</a>
+          <a href="#services" onclick="navigateToSection('services', event)" class="hover:text-orange-600 transition-colors">Prestations</a>
+          <a href="#ramonage" onclick="navigateToSection('ramonage', event)" class="hover:text-orange-600 transition-colors">Ramonage</a>
+          <a href="#zone" onclick="navigateToSection('zone', event)" class="hover:text-orange-600 transition-colors">Zone</a>
+          <a href="#formulaire-contact" onclick="scrollToForm(event)" class="hover:text-orange-600 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Actions Droite : Bouton d'appel direct + Devis -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <!-- Bouton d'appel direct 100 % cliquable -->
+          <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" aria-label="Appeler Estebe Joël au 06 89 57 75 92" class="relative z-20 inline-flex items-center gap-1.5 sm:gap-2 font-extrabold text-xs sm:text-sm px-3 py-2.5 rounded-xl bg-orange-50 sm:bg-slate-100 hover:bg-orange-100 active:bg-orange-200 border border-orange-200 sm:border-slate-200 transition-all cursor-pointer touch-manipulation select-none" style="color: var(--brand-dark);">
+            <svg class="w-4 h-4 text-orange-600 shrink-0 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            <span class="sm:hidden pointer-events-none">Appeler</span>
+            <span class="hidden sm:inline pointer-events-none">06 89 57 75 92</span>
+          </a>
+
+          <!-- Bouton Devis (Desktop/Tablette) -->
+          <a href="#formulaire-contact" onclick="scrollToForm(event)" class="hidden md:inline-flex text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer" style="background-color: var(--brand-accent);">
+            Devis gratuit
+          </a>
+
+          <!-- BOUTON MENU MOBILE (3 PETITS TRAITS) 100 % CLIQUABLE & TACTILE -->
+          <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu(event)" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir ou fermer le menu" class="lg:hidden relative z-50 p-3 rounded-xl text-slate-900 bg-slate-100 hover:bg-orange-100 active:bg-orange-200 border border-slate-300 transition-all active:scale-95 cursor-pointer touch-manipulation select-none">
+            <!-- Icône 3 petits traits -->
+            <svg id="burger-icon-open" class="w-6 h-6 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <!-- Icône Croix quand le menu est ouvert -->
+            <svg id="burger-icon-close" class="w-6 h-6 hidden pointer-events-none text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- TIROIR MENU MOBILE : CHAQUE ÉLÉMENT EST 100 % CLIQUABLE PLEINE LARGEUR -->
+    <!-- =================================================================== -->
+    <nav id="mobile-menu" aria-label="Navigation mobile" class="hidden lg:hidden relative z-50 bg-white border-t-2 border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-2xl max-h-[85vh] overflow-y-auto">
+      
+      <!-- 1. Accueil / Haut de page -->
+      <a href="#accueil" onclick="handleMobileNavSection('accueil', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-extrabold text-slate-900 bg-slate-50 hover:bg-slate-100 active:bg-orange-50 active:scale-[0.99] border border-slate-200/80 transition-all cursor-pointer touch-manipulation">
+        <span class="flex items-center gap-3 pointer-events-none">
+          <span class="text-base">🏠</span>
+          <span>Accueil / Haut de page</span>
+        </span>
+        <span class="text-slate-400 font-bold pointer-events-none">→</span>
+      </a>
+
+      <!-- 2. Carte de visite -->
+      <a href="#carte-visite" onclick="handleMobileNavSection('carte-visite', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-extrabold text-slate-900 bg-slate-50 hover:bg-slate-100 active:bg-orange-50 active:scale-[0.99] border border-slate-200/80 transition-all cursor-pointer touch-manipulation">
+        <span class="flex items-center gap-3 pointer-events-none">
+          <span class="text-base">🪪</span>
+          <span>Carte de visite</span>
+        </span>
+        <span class="text-slate-400 font-bold pointer-events-none">→</span>
+      </a>
+
+      <!-- 3. Les 6 Prestations cliquables individuellement pleine largeur -->
+      <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+        <a href="#services" onclick="handleMobileNavSection('services', event)" class="w-full flex items-center justify-between py-2 px-2.5 rounded-lg text-xs font-extrabold uppercase tracking-wider text-slate-700 hover:bg-white active:scale-[0.99] transition-all cursor-pointer touch-manipulation">
+          <span class="pointer-events-none">🛠️ Nos 6 Prestations (Voir tout)</span>
+          <span class="text-orange-600 pointer-events-none">↓</span>
+        </a>
+
+        <div class="grid grid-cols-1 gap-1.5 pt-1">
+          <!-- Plomberie générale -->
+          <button type="button" onclick="handleMobileNavService('service-plomberie', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-bold text-slate-900 bg-white hover:bg-sky-50 active:bg-sky-100 active:scale-[0.99] border border-slate-200/90 shadow-2xs transition-all cursor-pointer touch-manipulation">
+            <span class="flex items-center gap-3 pointer-events-none">
+              <span class="text-base">💧</span>
+              <span>Plomberie générale</span>
+            </span>
+            <span class="text-xs font-extrabold text-sky-700 pointer-events-none">Voir →</span>
+          </button>
+
+          <!-- Dépannage urgent -->
+          <button type="button" onclick="handleMobileNavService('service-plomberie', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-bold text-slate-900 bg-white hover:bg-lime-50 active:bg-lime-100 active:scale-[0.99] border border-slate-200/90 shadow-2xs transition-all cursor-pointer touch-manipulation">
+            <span class="flex items-center gap-3 pointer-events-none">
+              <span class="text-base">🔧</span>
+              <span>Dépannage urgent</span>
+            </span>
+            <span class="text-xs font-extrabold text-lime-700 pointer-events-none">Voir →</span>
+          </button>
+
+          <!-- Chauffage -->
+          <button type="button" onclick="handleMobileNavService('service-chauffage', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-bold text-slate-900 bg-white hover:bg-sky-50 active:bg-sky-100 active:scale-[0.99] border border-slate-200/90 shadow-2xs transition-all cursor-pointer touch-manipulation">
+            <span class="flex items-center gap-3 pointer-events-none">
+              <span class="text-base">🌡️</span>
+              <span>Chauffage</span>
+            </span>
+            <span class="text-xs font-extrabold text-sky-700 pointer-events-none">Voir →</span>
+          </button>
+
+          <!-- Salle de bain -->
+          <button type="button" onclick="handleMobileNavService('service-sdb', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-bold text-slate-900 bg-white hover:bg-indigo-50 active:bg-indigo-100 active:scale-[0.99] border border-slate-200/90 shadow-2xs transition-all cursor-pointer touch-manipulation">
+            <span class="flex items-center gap-3 pointer-events-none">
+              <span class="text-base">🛁</span>
+              <span>Salle de bain</span>
+            </span>
+            <span class="text-xs font-extrabold text-indigo-700 pointer-events-none">Voir →</span>
+          </button>
+
+          <!-- Ramonage -->
+          <button type="button" onclick="handleMobileNavService('service-ramonage', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-bold text-slate-900 bg-white hover:bg-orange-50 active:bg-orange-100 active:scale-[0.99] border border-slate-200/90 shadow-2xs transition-all cursor-pointer touch-manipulation">
+            <span class="flex items-center gap-3 pointer-events-none">
+              <span class="text-base">🔥</span>
+              <span>Ramonage</span>
+            </span>
+            <span class="text-xs font-extrabold text-orange-600 pointer-events-none">Voir →</span>
+          </button>
+
+          <!-- Adoucisseur -->
+          <button type="button" onclick="handleMobileNavService('service-adoucisseur', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-bold text-slate-900 bg-white hover:bg-cyan-50 active:bg-cyan-100 active:scale-[0.99] border border-slate-200/90 shadow-2xs transition-all cursor-pointer touch-manipulation">
+            <span class="flex items-center gap-3 pointer-events-none">
+              <span class="text-base">🛡️</span>
+              <span>Adoucisseur d'eau</span>
+            </span>
+            <span class="text-xs font-extrabold text-cyan-700 pointer-events-none">Voir →</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. Zone d'intervention -->
+      <a href="#zone" onclick="handleMobileNavSection('zone', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-extrabold text-slate-900 bg-slate-50 hover:bg-slate-100 active:bg-orange-50 active:scale-[0.99] border border-slate-200/80 transition-all cursor-pointer touch-manipulation">
+        <span class="flex items-center gap-3 pointer-events-none">
+          <span class="text-base">📍</span>
+          <span>Zone d'intervention (Servian & 34)</span>
+        </span>
+        <span class="text-slate-400 font-bold pointer-events-none">→</span>
+      </a>
+
+      <!-- 5. Contact & Coordonnées -->
+      <a href="#contact-section" onclick="handleMobileNavSection('contact-section', event)" class="w-full flex items-center justify-between py-3 px-4 rounded-xl text-sm font-extrabold text-slate-900 bg-slate-50 hover:bg-slate-100 active:bg-orange-50 active:scale-[0.99] border border-slate-200/80 transition-all cursor-pointer touch-manipulation">
+        <span class="flex items-center gap-3 pointer-events-none">
+          <span class="text-base">📇</span>
+          <span>Contact & Coordonnées</span>
+        </span>
+        <span class="text-slate-400 font-bold pointer-events-none">→</span>
+      </a>
+
+      <!-- 6. Boutons d'action directe pleine largeur -->
+      <div class="pt-2 space-y-2.5">
+        <!-- Demander un devis gratuit -> formulaire + focus -->
+        <button type="button" onclick="handleMobileNavForm(event)" class="w-full flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl font-extrabold text-sm text-white shadow-md active:scale-[0.99] transition-all cursor-pointer touch-manipulation" style="background-color: var(--brand-accent);">
+          <span class="pointer-events-none">📝 Demander un devis gratuit</span>
+        </button>
+
+        <!-- Appeler le 06 89 57 75 92 -->
+        <a href="tel:+33689577592" target="_top" onclick="closeMobileMenu(); triggerPhoneCall(event);" class="w-full flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-xl font-extrabold text-sm text-white shadow-sm active:scale-[0.99] transition-all cursor-pointer touch-manipulation" style="background-color: var(--brand-dark);">
+          <span class="pointer-events-none">📞 Appeler le 06 89 57 75 92</span>
+        </a>
+
+        <!-- Envoyer un e-mail à estebejoel@gmail.com -->
+        <a href="mailto:estebejoel@gmail.com" target="_top" onclick="closeMobileMenu(); triggerMailto(event, 'estebejoel@gmail.com');" class="w-full flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl font-extrabold text-sm text-slate-900 bg-slate-100 hover:bg-slate-200 border border-slate-300 active:scale-[0.99] transition-all cursor-pointer touch-manipulation">
+          <span class="pointer-events-none">✉️ Envoyer un e-mail à estebejoel@gmail.com</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. SECTION CARTE DE VISITE OFFICIELLE (6 CATÉGORIES CLIQUABLES)       -->
+  <!-- ===================================================================== -->
+  <section id="carte-visite" class="scroll-mt-24 bg-gradient-to-b from-slate-100 via-slate-50 to-white py-8 lg:py-8 border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Carte de visite horizontale officielle mise en avant -->
+      <div class="animate-card relative bg-white text-slate-900 rounded-2xl shadow-xl overflow-hidden border border-slate-300/90 transition-all">
+        
+        <div class="bg-white p-5 sm:p-8 lg:p-7">
+          
+          <!-- Partie Haute : Emblème + ESTEBE Joël + PLOMBIER - CHAUFFAGISTE -->
+          <div class="flex flex-col sm:flex-row items-center gap-5 sm:gap-7 pb-5 border-b border-slate-200 text-center sm:text-left">
+            <div class="w-24 h-24 sm:w-28 sm:h-28 shrink-0">
+              <svg class="w-full h-full pointer-events-none" viewBox="0 0 140 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="cardBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0284C7"/>
+                    <stop offset="100%" stop-color="#072D61"/>
+                  </linearGradient>
+                  <linearGradient id="cardOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FB923C"/>
+                    <stop offset="100%" stop-color="#EA580C"/>
+                  </linearGradient>
+                </defs>
+                <path d="M18 65C18 82 26 97 38 106L55 88C46 82 40 73 39 63L18 65Z" fill="#65A30D"/>
+                <path d="M38 106C50 115 65 119 80 117L76 96C68 97 61 94 55 88L38 106Z" fill="#F97316"/>
+                <path d="M84 18C109 24 126 47 125 73" stroke="url(#cardBlue)" stroke-width="6.5" stroke-linecap="round"/>
+                <path d="M16 62L62 20L102 54" stroke="#1E293B" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M29 50V31H40V41" fill="#1E293B"/>
+                <rect x="25" y="27" width="18" height="4.5" rx="1.5" fill="#1E293B"/>
+                <rect x="53" y="42" width="7.5" height="7.5" rx="1" fill="#1E293B"/>
+                <rect x="63.5" y="42" width="7.5" height="7.5" rx="1" fill="#1E293B"/>
+                <rect x="53" y="52.5" width="7.5" height="7.5" rx="1" fill="#1E293B"/>
+                <rect x="63.5" y="52.5" width="7.5" height="7.5" rx="1" fill="#1E293B"/>
+                <path d="M62 64C62 64 46 84 46 97C46 106 53 113 62 113C71 113 78 106 78 97C78 84 62 64 62 64Z" fill="url(#cardBlue)"/>
+                <path d="M53 96C53 101 57 105 62 106" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+                <path d="M92 46C92 46 76 66 76 85C76 98 85 108 97 109C109 108 118 98 118 85C118 70 107 57 104 54C104 60 100 64 100 64C100 64 101 53 92 46Z" fill="url(#cardOrange)"/>
+                <path d="M95 77C95 77 88 85 88 94C88 100 92 104 97 105C102 104 106 100 106 94C106 86 95 77 95 77Z" fill="#FEF3C7"/>
+              </svg>
+            </div>
+
+            <div class="flex-1">
+              <div class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-slate-900 leading-none">
+                ESTEBE <span style="color: #65A30D;">Joël</span>
+              </div>
+              <div class="flex items-center justify-center sm:justify-start gap-3 mt-3">
+                <span class="hidden sm:inline-block h-1 w-10 rounded-full" style="background-color: var(--brand-dark);"></span>
+                <span class="font-display font-extrabold text-base sm:text-xl lg:text-2xl uppercase tracking-wide" style="color: var(--brand-dark);">
+                  PLOMBIER - CHAUFFAGISTE
+                </span>
+                <span class="hidden sm:inline-block h-1 w-10 rounded-full" style="background-color: var(--brand-accent);"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PARTIE BASSE : LES 6 CATÉGORIES OFFICIELLES CLIQUABLES -->
+          <div class="grid grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-1 lg:divide-x divide-slate-200 pt-5 text-center">
+            
+            <!-- 1. PLOMBERIE -->
+            <button type="button" onclick="navigateToService('service-plomberie', event)" class="group px-2 py-3 rounded-xl lg:rounded-none bg-slate-50/70 lg:bg-transparent hover:bg-sky-50 border border-slate-200/60 lg:border-0 transition-all flex flex-col items-center justify-between gap-2 cursor-pointer focus:outline-none">
+              <svg class="w-8 h-8 sm:w-9 sm:h-9 transition-transform group-hover:scale-110 pointer-events-none" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4C18 4 8 16 8 23.5C8 29 12.5 33 18 33C23.5 33 28 29 28 23.5C28 16 18 4 18 4Z" fill="#0047AB"/>
+                <path d="M12.5 23C12.5 26.5 15 29 18 29.5" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              <span class="font-display font-extrabold text-[11px] sm:text-xs tracking-tight text-slate-900 group-hover:text-blue-800 uppercase pointer-events-none">PLOMBERIE</span>
+            </button>
+
+            <!-- 2. DÉPANNAGE -->
+            <button type="button" onclick="navigateToService('service-plomberie', event)" class="group px-2 py-3 rounded-xl lg:rounded-none bg-slate-50/70 lg:bg-transparent hover:bg-lime-50 border border-slate-200/60 lg:border-0 transition-all flex flex-col items-center justify-between gap-2 cursor-pointer focus:outline-none">
+              <svg class="w-8 h-8 sm:w-9 sm:h-9 transition-transform group-hover:scale-110 pointer-events-none" viewBox="0 0 36 36" fill="none">
+                <path d="M27.5 19.5C25.2 21.8 21.8 22.3 19 21L10.5 29.5C9.3 30.7 7.4 30.7 6.2 29.5C5 28.3 5 26.4 6.2 25.2L14.7 16.7C13.4 13.9 13.9 10.5 16.2 8.2C18.3 6.1 21.3 5.5 24 6.4L19.8 10.6L21.2 14.5L25.1 15.9L29.3 11.7C30.2 14.4 29.6 17.4 27.5 19.5Z" fill="#65A30D"/>
+                <circle cx="8.5" cy="27.2" r="1.3" fill="white"/>
+              </svg>
+              <span class="font-display font-extrabold text-[11px] sm:text-xs tracking-tight text-slate-900 group-hover:text-lime-700 uppercase pointer-events-none">DÉPANNAGE</span>
+            </button>
+
+            <!-- 3. RAMONAGE -->
+            <button type="button" onclick="navigateToService('service-ramonage', event)" class="group px-2 py-3 rounded-xl lg:rounded-none bg-slate-50/70 lg:bg-transparent hover:bg-orange-50 border border-slate-200/60 lg:border-0 transition-all flex flex-col items-center justify-between gap-2 cursor-pointer focus:outline-none">
+              <svg class="w-8 h-8 sm:w-9 sm:h-9 transition-transform group-hover:scale-110 pointer-events-none" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4C18 4 9 13.5 9 22.5C9 28 13 32.5 18.5 33C24 32.5 28 28 28 22.5C28 16.5 23.5 11.5 22 10C22 13 20 14.5 20 14.5C20 14.5 20.5 9 18 4Z" fill="#FF5500"/>
+                <path d="M18.5 19C18.5 19 15 22.5 15 26.5C15 29 16.5 31 18.5 31.5C20.5 31 22 29 22 26.5C22 23 18.5 19 18.5 19Z" fill="white"/>
+              </svg>
+              <span class="font-display font-extrabold text-[11px] sm:text-xs tracking-tight text-slate-900 group-hover:text-orange-600 uppercase pointer-events-none">RAMONAGE</span>
+            </button>
+
+            <!-- 4. CHAUFFAGE -->
+            <button type="button" onclick="navigateToService('service-chauffage', event)" class="group px-2 py-3 rounded-xl lg:rounded-none bg-slate-50/70 lg:bg-transparent hover:bg-sky-50 border border-slate-200/60 lg:border-0 transition-all flex flex-col items-center justify-between gap-2 cursor-pointer focus:outline-none">
+              <svg class="w-8 h-8 sm:w-9 sm:h-9 transition-transform group-hover:scale-110 pointer-events-none" viewBox="0 0 36 36" fill="none">
+                <path d="M13 6C12 8 14 9.5 13 11.5M18 6C17 8 19 9.5 18 11.5M23 6C22 8 24 9.5 23 11.5" stroke="#FF5500" stroke-width="2" stroke-linecap="round"/>
+                <rect x="8" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="13.5" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="19" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="24.5" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="6" y="17" width="24" height="2" rx="1" fill="#0047AB"/>
+                <rect x="6" y="25" width="24" height="2" rx="1" fill="#0047AB"/>
+              </svg>
+              <span class="font-display font-extrabold text-[11px] sm:text-xs tracking-tight text-slate-900 group-hover:text-blue-800 uppercase pointer-events-none">CHAUFFAGE</span>
+            </button>
+
+            <!-- 5. SALLE DE BAIN -->
+            <button type="button" onclick="navigateToService('service-sdb', event)" class="group px-2 py-3 rounded-xl lg:rounded-none bg-slate-50/70 lg:bg-transparent hover:bg-indigo-50 border border-slate-200/60 lg:border-0 transition-all flex flex-col items-center justify-between gap-2 cursor-pointer focus:outline-none">
+              <svg class="w-8 h-8 sm:w-9 sm:h-9 transition-transform group-hover:scale-110 pointer-events-none" viewBox="0 0 36 36" fill="none">
+                <path d="M27 21V9C27 7.3 25.7 6 24 6C22.3 6 21 7.3 21 9V10" stroke="#0047AB" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M18.5 10.5H23.5" stroke="#0047AB" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="19.5" cy="13.5" r="0.9" fill="#0284C7"/>
+                <circle cx="21" cy="13.5" r="0.9" fill="#0284C7"/>
+                <circle cx="22.5" cy="13.5" r="0.9" fill="#0284C7"/>
+                <circle cx="18.5" cy="16.5" r="0.9" fill="#0284C7"/>
+                <circle cx="20.5" cy="16.5" r="0.9" fill="#0284C7"/>
+                <circle cx="22.5" cy="16.5" r="0.9" fill="#0284C7"/>
+                <path d="M6 21H30V23C30 26.9 26.9 30 23 30H13C9.1 30 6 26.9 6 23V21Z" fill="#0047AB"/>
+                <path d="M5 21H31" stroke="#0047AB" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M11 30L9.5 32.5M25 30L26.5 32.5" stroke="#0047AB" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              <span class="font-display font-extrabold text-[11px] sm:text-xs tracking-tight text-slate-900 group-hover:text-indigo-800 uppercase pointer-events-none">SALLE DE BAIN</span>
+            </button>
+
+            <!-- 6. ADOUCISSEUR -->
+            <button type="button" onclick="navigateToService('service-adoucisseur', event)" class="group px-2 py-3 rounded-xl lg:rounded-none bg-slate-50/70 lg:bg-transparent hover:bg-cyan-50 border border-slate-200/60 lg:border-0 transition-all flex flex-col items-center justify-between gap-2 cursor-pointer focus:outline-none">
+              <svg class="w-8 h-8 sm:w-9 sm:h-9 transition-transform group-hover:scale-110 pointer-events-none" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4L6 9.5V18C6 25.5 11.1 31.9 18 33.5C24.9 31.9 30 25.5 30 18V9.5L18 4Z" fill="#0284C7"/>
+                <path d="M18 11C18 11 13.5 16.5 13.5 20C13.5 22.5 15.5 24.5 18 24.5C20.5 24.5 22.5 22.5 22.5 20C22.5 16.5 18 11 18 11Z" fill="white"/>
+              </svg>
+              <span class="font-display font-extrabold text-[11px] sm:text-xs tracking-tight text-slate-900 group-hover:text-cyan-800 uppercase pointer-events-none">ADOUCISSEUR</span>
+            </button>
+
+          </div>
+        </div>
+
+        <!-- Pied de la carte de visite avec numéro de téléphone 100 % cliquable -->
+        <div class="relative z-10 px-4 sm:px-6 py-3.5 text-white flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-semibold" style="background-color: var(--brand-dark);">
+          <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-orange-500 active:bg-orange-600 text-white font-extrabold transition-colors cursor-pointer touch-manipulation">
+            <span>📞 06 89 57 75 92</span>
+          </a>
+          <span class="text-sky-200">📍 24 av. d'Abeilhan, 34290 Servian</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. BANNIÈRE D'ACCUEIL (HERO)                                          -->
+  <!-- ===================================================================== -->
+  <section class="hero-gradient text-white py-14 md:py-12 lg:py-10 relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sky-400/10 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-orange-500/10 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-bold uppercase tracking-widest text-sky-300 mb-5">
+        <span class="w-2 h-2 rounded-full bg-orange-400"></span>
+        <span>SERVIAN ET ALENTOURS </span>
+      </div>
+
+      <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-5xl tracking-tight leading-tight mb-4">
+        ESTEBE JOËL, <span class="text-sky-300">PLOMBIER</span> CHAUFFAGISTE
+      </h1>
+
+      <p class="text-white/95 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed mb-7">
+        Installation, réparation, rénovation, entretien et dépannage de plomberie pour vos équipements sanitaires et thermiques. Professionnalisme, disponibilité, rapidité d'intervention et respect des délais. <a href="#formulaire-contact" onclick="scrollToForm(event)" class="underline decoration-orange-400 decoration-2 underline-offset-4 font-bold hover:text-orange-300 transition-colors">Devis gratuit.</a>
+      </p>
+
+      <!-- Boutons d'action principaux -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl font-bold text-base text-white shadow-lg hover:shadow-xl active:scale-[0.99] transition-all transform hover:-translate-y-0.5 cursor-pointer touch-manipulation" style="background-color: var(--brand-accent);">
+          <svg class="w-5 h-5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          <span>06 89 57 75 92</span>
+        </a>
+        <a href="#formulaire-contact" onclick="scrollToForm(event)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-base bg-white text-slate-900 hover:bg-slate-100 shadow-md transition-all cursor-pointer">
+          <span>Demander un devis gratuit</span>
+        </a>
+      </div>
+
+      <!-- Badge Garantie Décennale -->
+      <div class="mt-7 inline-flex items-center gap-2 text-xs sm:text-sm text-sky-200 font-medium">
+        <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+        </svg>
+        <span>Assurance décennale et RC professionnelle</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. SECTION SERVICES (FOND GRIS TRÈS CLAIR #F8FAFC)                    -->
+  <!-- ===================================================================== -->
+  <section id="services" class="scroll-mt-24 py-16 md:py-12 lg:py-10 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- En-tête de section -->
+      <div class="max-w-3xl mb-10 lg:mb-8">
+        <div class="inline-flex items-center gap-2 mb-3">
+          <span class="w-6 h-0.5 rounded-full" style="background-color: var(--brand-accent);"></span>
+          <span class="text-xs font-bold uppercase tracking-widest" style="color: var(--brand-accent);">MES PRESTATIONS</span>
+        </div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-tight uppercase mb-4" style="color: var(--brand-dark);">
+          TOUT POUR VOTRE PLOMBERIE ET VOTRE CHAUFFAGE
+        </h2>
+        <p class="text-slate-700 text-base sm:text-lg">
+          Quelle que soit votre demande, je prends en charge l'intégralité de vos travaux de plomberie, de chauffage ou de salle de bains.
+        </p>
+      </div>
+
+      <!-- Grille de 5 cartes services équilibrée -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:gap-5">
+        
+        <!-- Carte 1 : PLOMBERIE GÉNÉRALE & DÉPANNAGE -->
+        <div id="service-plomberie" class="scroll-mt-28 lg:col-span-2 bg-white rounded-2xl p-6 lg:p-5 shadow-sm hover:shadow-md border border-slate-200/80 transition-all flex flex-col">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4C18 4 8 16 8 23.5C8 29 12.5 33 18 33C23.5 33 28 29 28 23.5C28 16 18 4 18 4Z" fill="#0047AB"/>
+                <path d="M12.5 23C12.5 26.5 15 29 18 29.5" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-lg uppercase leading-snug" style="color: var(--brand-dark);">PLOMBERIE GÉNÉRALE & DÉPANNAGE</h3>
+          </div>
+          <p class="text-sm text-slate-600 mb-4">Installation et dépannage rapide dans le neuf et la rénovation.</p>
+          <ul class="space-y-2 text-sm text-slate-800 mt-auto">
+            <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">•</span> Pose de sanitaires</li>
+            <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">•</span> Réparation de fuites d'eau</li>
+            <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">•</span> Remplacement robinetterie</li>
+            <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">•</span> Pose chauffe-eau / cumulus</li>
+            <li class="flex items-start gap-2"><span class="text-sky-600 font-bold">•</span> Débouchage de canalisations</li>
+          </ul>
+          <a href="#formulaire-contact" onclick="scrollToForm(event, 'Dépannage plomberie')" class="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-orange-600 hover:text-orange-700">
+            <span>Demander un devis</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Carte 2 : CHAUFFAGE -->
+        <div id="service-chauffage" class="scroll-mt-28 lg:col-span-2 bg-white rounded-2xl p-6 lg:p-5 shadow-sm hover:shadow-md border border-slate-200/80 transition-all flex flex-col">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none">
+                <path d="M13 6C12 8 14 9.5 13 11.5M18 6C17 8 19 9.5 18 11.5M23 6C22 8 24 9.5 23 11.5" stroke="#FF5500" stroke-width="2" stroke-linecap="round"/>
+                <rect x="8" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="13.5" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="19" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="24.5" y="14" width="3.5" height="16" rx="1.7" fill="#0047AB"/>
+                <rect x="6" y="17" width="24" height="2" rx="1" fill="#0047AB"/>
+                <rect x="6" y="25" width="24" height="2" rx="1" fill="#0047AB"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-lg uppercase leading-snug" style="color: var(--brand-dark);">CHAUFFAGE</h3>
+          </div>
+          <p class="text-sm text-slate-700 leading-relaxed mb-4">
+            Installation, dépannage et entretien de vos appareils de chauffage pour une chaleur douce et maîtrisée toute l'année.
+          </p>
+          <ul class="space-y-2 text-sm text-slate-800 mt-auto">
+            <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span> Pose et remplacement de radiateurs</li>
+            <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span> Désembouage circuit de chauffage</li>
+            <li class="flex items-start gap-2"><span class="text-orange-600 font-bold">•</span> Entretien et dépannage rapide</li>
+          </ul>
+          <a href="#formulaire-contact" onclick="scrollToForm(event, 'Chauffage')" class="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-orange-600 hover:text-orange-700">
+            <span>Demander un devis</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Carte 3 : SALLE DE BAIN -->
+        <div id="service-sdb" class="scroll-mt-28 lg:col-span-2 bg-white rounded-2xl p-6 lg:p-5 shadow-sm hover:shadow-md border border-slate-200/80 transition-all flex flex-col">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none">
+                <path d="M27 21V9C27 7.3 25.7 6 24 6C22.3 6 21 7.3 21 9V10" stroke="#0047AB" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M18.5 10.5H23.5" stroke="#0047AB" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="19.5" cy="13.5" r="0.9" fill="#0284C7"/>
+                <circle cx="21" cy="13.5" r="0.9" fill="#0284C7"/>
+                <circle cx="22.5" cy="13.5" r="0.9" fill="#0284C7"/>
+                <circle cx="18.5" cy="16.5" r="0.9" fill="#0284C7"/>
+                <circle cx="20.5" cy="16.5" r="0.9" fill="#0284C7"/>
+                <circle cx="22.5" cy="16.5" r="0.9" fill="#0284C7"/>
+                <path d="M6 21H30V23C30 26.9 26.9 30 23 30H13C9.1 30 6 26.9 6 23V21Z" fill="#0047AB"/>
+                <path d="M5 21H31" stroke="#0047AB" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M11 30L9.5 32.5M25 30L26.5 32.5" stroke="#0047AB" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-lg uppercase leading-snug" style="color: var(--brand-dark);">SALLE DE BAIN</h3>
+          </div>
+          <p class="text-sm text-slate-600 mb-4">Créer et rénover votre salle de bain clé en main sur mesure.</p>
+          <ul class="space-y-2 text-sm text-slate-800 mt-auto">
+            <li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">•</span> Pose de receveur de douche plat et parois</li>
+            <li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">•</span> Pose de meuble de salle de bain</li>
+            <li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">•</span> Pose de baignoire</li>
+            <li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">•</span> Remplacement baignoire par douche</li>
+            <li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">•</span> Pose de faïence</li>
+          </ul>
+          <a href="#formulaire-contact" onclick="scrollToForm(event, 'Salle de bain')" class="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-orange-600 hover:text-orange-700">
+            <span>Demander un devis</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Carte 4 : RAMONAGE -->
+        <div id="service-ramonage" class="scroll-mt-28 lg:col-start-2 lg:col-span-2 bg-white rounded-2xl p-6 lg:p-5 shadow-sm hover:shadow-md border border-slate-200/80 transition-all flex flex-col">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-orange-50 border border-orange-100 flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4C18 4 9 13.5 9 22.5C9 28 13 32.5 18.5 33C24 32.5 28 28 28 22.5C28 16.5 23.5 11.5 22 10C22 13 20 14.5 20 14.5C20 14.5 20.5 9 18 4Z" fill="#FF5500"/>
+                <path d="M18.5 19C18.5 19 15 22.5 15 26.5C15 29 16.5 31 18.5 31.5C20.5 31 22 29 22 26.5C22 23 18.5 19 18.5 19Z" fill="white"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-lg uppercase leading-snug" style="color: var(--brand-dark);">RAMONAGE</h3>
+          </div>
+          <p class="text-sm text-slate-700 leading-relaxed mb-4">
+            Entretien complet des conduits de fumée, cheminées, inserts et poêles à bois.
+          </p>
+          <div class="mt-auto pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+            <span class="inline-block text-xs font-bold text-orange-700 bg-orange-50 px-3 py-1.5 rounded-lg">
+              Certificat officiel délivré
+            </span>
+            <a href="#formulaire-contact" onclick="scrollToForm(event, 'Ramonage')" class="text-xs font-extrabold uppercase tracking-wider text-orange-600 hover:text-orange-700">Devis →</a>
+          </div>
+        </div>
+
+        <!-- Carte 5 : ADOUCISSEUR -->
+        <div id="service-adoucisseur" class="scroll-mt-28 md:col-span-2 lg:col-span-2 bg-white rounded-2xl p-6 lg:p-5 shadow-sm hover:shadow-md border border-slate-200/80 transition-all flex flex-col">
+          <div class="flex items-center gap-3.5 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-cyan-50 border border-cyan-100 flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none">
+                <path d="M18 4L6 9.5V18C6 25.5 11.1 31.9 18 33.5C24.9 31.9 30 25.5 30 18V9.5L18 4Z" fill="#0284C7"/>
+                <path d="M18 11C18 11 13.5 16.5 13.5 20C13.5 22.5 15.5 24.5 18 24.5C20.5 24.5 22.5 22.5 22.5 20C22.5 16.5 18 11 18 11Z" fill="white"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-lg uppercase leading-snug" style="color: var(--brand-dark);">ADOUCISSEUR</h3>
+          </div>
+          <p class="text-sm text-slate-700 leading-relaxed mb-4">
+            Installation et entretien d'adoucisseur d'eau anti-calcaire pour protéger vos canalisations, votre électroménager et votre peau.
+          </p>
+          <div class="mt-auto pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+            <span class="inline-block text-xs font-bold text-emerald-800 bg-emerald-50 px-3 py-1.5 rounded-lg">
+              Fourniture & mise en service
+            </span>
+            <a href="#formulaire-contact" onclick="scrollToForm(event, 'Adoucisseur d\'eau')" class="text-xs font-extrabold uppercase tracking-wider text-orange-600 hover:text-orange-700">Devis →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. SECTION RAMONAGE & RÉGLEMENTATION (FOND BLANC)                     -->
+  <!-- ===================================================================== -->
+  <section id="ramonage" class="scroll-mt-24 py-16 md:py-12 lg:py-10 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2">
+            <span class="w-6 h-0.5 rounded-full" style="background-color: var(--brand-accent);"></span>
+            <span class="text-xs font-bold uppercase tracking-widest" style="color: var(--brand-accent);">SÉCURITÉ & ASSURANCE</span>
+          </div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl uppercase tracking-tight" style="color: var(--brand-dark);">
+            RAMONAGE DE CHEMINÉES, INSERTS & POÊLES
+          </h2>
+          <p class="text-slate-700 text-base leading-relaxed">
+            Le ramonage régulier de vos conduits d'évacuation des fumées prévient les risques d'intoxication au monoxyde de carbone et d'incendie de conduit, tout en optimisant le rendement de votre appareil de chauffage.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900 text-sm mb-1">📜 Certificat de ramonage</div>
+              <p class="text-xs text-slate-700">Remise immédiate de l'attestation officielle exigée par votre compagnie d'assurance habitation.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="font-bold text-slate-900 text-sm mb-1">🧹 Intervention propre</div>
+              <p class="text-xs text-slate-700">Protection soignée de votre foyer et aspiration des suies pour laisser votre intérieur impeccable.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="p-7 rounded-2xl bg-slate-50 border-2 border-orange-200 shadow-sm space-y-4">
+            <h3 class="font-display font-extrabold text-xl uppercase text-slate-900">
+              PRENDRE RENDEZ-VOUS RAMONAGE
+            </h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Intervention rapide à Servian et dans un rayon de 25 km. Demandez votre créneau ou votre devis en ligne.
+            </p>
+            <div class="pt-2 flex flex-col gap-3">
+              <a href="#formulaire-contact" onclick="scrollToForm(event, 'Ramonage')" class="w-full text-center py-3.5 px-5 rounded-xl text-white font-bold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer" style="background-color: var(--brand-accent);">
+                Demander un devis ramonage
+              </a>
+              <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" class="w-full text-center py-3 px-5 rounded-xl font-bold text-sm border border-slate-300 bg-white text-slate-900 hover:bg-slate-100 active:bg-slate-200 transition-colors cursor-pointer touch-manipulation">
+                Appeler le 06 89 57 75 92
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5B. ZONE D'INTERVENTION AUTOUR DE SERVIAN                             -->
+  <!-- ===================================================================== -->
+  <section id="zone" class="scroll-mt-24 py-14 md:py-10 lg:py-9 bg-slate-50 border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-6">
+        <div class="inline-flex items-center gap-2 mb-2">
+          <span class="w-6 h-0.5 rounded-full" style="background-color: var(--brand-accent);"></span>
+          <span class="text-xs font-bold uppercase tracking-widest" style="color: var(--brand-accent);">SECTEUR GÉOGRAPHIQUE</span>
+        </div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl uppercase tracking-tight" style="color: var(--brand-dark);">
+          ZONE D'INTERVENTION AUTOUR DE SERVIAN (34)
+        </h2>
+        <p class="text-slate-700 text-sm sm:text-base mt-2">
+          Basé à Servian (34290), j'interviens rapidement chez les particuliers et professionnels sur l'ensemble du Biterrois et du Pézenas :
+        </p>
+      </div>
+
+      <div id="cities-container" class="flex flex-wrap gap-2"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. SECTION CONTACT & FORMULAIRE DE DEVIS (FOND CLAIR, TEXTES FONCÉS)  -->
+  <!-- ===================================================================== -->
+  <section id="contact-section" class="scroll-mt-20 py-16 md:py-12 lg:py-10 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Colonne Gauche : Textes foncés ultra-lisibles sur fond clair -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="inline-flex items-center gap-2">
+            <span class="w-6 h-0.5 rounded-full" style="background-color: var(--brand-accent);"></span>
+            <span class="text-xs font-extrabold uppercase tracking-widest" style="color: var(--brand-accent);">CONTACT & DEVIS</span>
+          </div>
+
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 uppercase tracking-tight leading-tight">
+            UN PROJET, UN DÉPANNAGE ?
+          </h2>
+
+          <p class="text-slate-800 font-medium text-base leading-relaxed">
+            Je suis à votre disposition pour répondre à toutes vos demandes, avec efficacité, dans les meilleurs délais. <a href="#formulaire-contact" onclick="scrollToForm(event)" class="font-extrabold text-orange-600 underline decoration-2 underline-offset-4 hover:text-orange-700">Devis gratuit.</a>
+          </p>
+
+          <div class="space-y-3.5 pt-2">
+            <!-- Téléphone direct : 06 89 57 75 92 -->
+            <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" class="relative z-10 flex items-center justify-between gap-4 p-4 rounded-2xl bg-white hover:bg-orange-50 active:bg-orange-100 border-2 border-orange-300/80 hover:border-orange-500 shadow-sm transition-all cursor-pointer touch-manipulation">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 shadow-xs pointer-events-none" style="background-color: var(--brand-accent);">
+                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-600 font-bold uppercase tracking-wider">Téléphone direct</div>
+                  <div class="font-extrabold text-lg text-slate-900">06 89 57 75 92</div>
+                </div>
+              </div>
+              <span class="px-3 py-1.5 rounded-lg bg-orange-100 text-orange-800 text-xs font-extrabold uppercase tracking-wide shrink-0 pointer-events-none">
+                Appeler →
+              </span>
+            </a>
+
+            <!-- Email cliquable -->
+            <a href="mailto:estebejoel@gmail.com" target="_top" onclick="triggerMailto(event, 'estebejoel@gmail.com')" class="relative z-10 flex items-center gap-4 p-4 rounded-2xl bg-white hover:bg-sky-50/70 active:bg-sky-100 border border-slate-300 shadow-xs transition-all cursor-pointer touch-manipulation">
+              <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 text-white shadow-xs pointer-events-none" style="background-color: var(--brand-dark);">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs text-slate-600 font-bold uppercase tracking-wider">Email</div>
+                <div class="font-extrabold text-base text-slate-900 break-all">estebejoel@gmail.com</div>
+              </div>
+            </a>
+
+            <!-- Adresse -->
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-300 shadow-xs">
+              <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 text-white shadow-xs" style="background-color: var(--brand-dark);">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs text-slate-600 font-bold uppercase tracking-wider">Adresse</div>
+                <div class="font-extrabold text-base text-slate-900">24 av. d'Abeilhan, 34290 Servian</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne Droite : Ancre exacte du Formulaire (#formulaire-contact) -->
+        <div id="formulaire-contact" class="scroll-mt-28 lg:col-span-7">
+          <div id="form-card-box" class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 lg:p-7 shadow-xl border border-slate-300 transition-all">
+            <div class="mb-5 pb-3.5 border-b border-slate-200">
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl uppercase text-slate-900">
+                DEMANDE DE DEVIS GRATUIT & CONTACT
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">Remplissez le formulaire ci-dessous, réponse rapide garantie.</p>
+            </div>
+
+            <!-- Formulaire prêt pour Web3Forms (remplacer VOTRE_CLE_WEB3FORMS_ICI par votre clé gratuite obtenue sur web3forms.com) -->
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+              <!-- Clé Web3Forms : collez votre access_key entre les guillemets pour recevoir les messages directement sur estebejoel@gmail.com -->
+              <input type="hidden" name="access_key" id="web3forms-access-key" value="VOTRE_CLE_WEB3FORMS_ICI" />
+              <input type="hidden" name="subject" value="Nouvelle demande de devis - Site ESTEBE Joël" />
+              <input type="hidden" name="from_name" value="Site Web ESTEBE Joël" />
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="input-nom" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Votre nom *</label>
+                  <input id="input-nom" name="nom" type="text" required placeholder="Nom et prénom" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors" />
+                </div>
+                <div>
+                  <label for="input-tel" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Téléphone *</label>
+                  <input id="input-tel" name="telephone" type="tel" required placeholder="06 00 00 00 00" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="input-email" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Email *</label>
+                  <input id="input-email" name="email" type="email" required placeholder="votre@email.fr" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors" />
+                </div>
+                <div>
+                  <label for="select-prestation" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Type de prestation</label>
+                  <select id="select-prestation" name="prestation" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm font-medium focus:outline-none focus:border-orange-500 focus:bg-white transition-colors">
+                    <option value="Dépannage plomberie">Dépannage plomberie</option>
+                    <option value="Installation / Rénovation plomberie">Installation / Rénovation plomberie</option>
+                    <option value="Chauffage">Chauffage</option>
+                    <option value="Salle de bain">Salle de bain</option>
+                    <option value="Ramonage">Ramonage</option>
+                    <option value="Adoucisseur d'eau">Adoucisseur d'eau</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="input-message" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Détail de la demande *</label>
+                <textarea id="input-message" name="message" rows="4" required placeholder="Décrivez votre besoin, votre commune et vos disponibilités..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors"></textarea>
+              </div>
+
+              <button id="submit-btn" type="submit" class="w-full py-4 rounded-xl text-white font-extrabold text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 cursor-pointer" style="background-color: var(--brand-accent);">
+                Envoyer ma demande de devis
+              </button>
+
+              <!-- Boîte de confirmation / statut d'envoi -->
+              <div id="form-feedback" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-900 text-sm font-semibold flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                  <span id="form-feedback-text">Merci ! Votre demande a bien été transmise à Joël Estebe.</span>
+                </div>
+                <a id="fallback-mailto-btn" href="mailto:estebejoel@gmail.com" target="_top" class="hidden shrink-0 px-3.5 py-2 rounded-lg bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 text-center">
+                  Ouvrir dans ma messagerie →
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. PIED DE PAGE (FOOTER BLEU TRÈS FONCÉ #041B3B)                      -->
+  <!-- ===================================================================== -->
+  <footer class="py-6 text-slate-300 text-xs sm:text-sm" style="background-color: #041B3B;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-semibold text-white">Estebe Joël - Plombier, chauffagiste, salle de bain, ramonage, adoucisseur</p>
+        <p class="text-slate-300 mt-1">
+          24 av. d'Abeilhan, 34290 Servian •
+          <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" class="text-white font-bold hover:text-orange-400 underline underline-offset-4 cursor-pointer">
+            06 89 57 75 92
+          </a>
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center sm:justify-end gap-4">
+        <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" class="font-bold text-white hover:text-orange-400 underline underline-offset-4 cursor-pointer">
+          📞 Appel direct
+        </a>
+        <a href="#formulaire-contact" onclick="scrollToForm(event)" class="font-bold text-orange-400 hover:text-orange-300 underline underline-offset-4">
+          Devis gratuit / Contact
+        </a>
+        <span>© 2025 Estebe Joël. Tous droits réservés.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BOUTON FLOTTANT D'APPEL DIRECT SUR MOBILE (BAS DE L'ÉCRAN)            -->
+  <!-- ===================================================================== -->
+  <a href="tel:+33689577592" target="_top" onclick="triggerPhoneCall(event)" aria-label="Appel direct 06 89 57 75 92" class="sm:hidden fixed bottom-4 left-4 right-4 z-50 flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-2xl text-white font-extrabold text-sm shadow-2xl border border-white/20 active:scale-[0.98] transition-transform cursor-pointer touch-manipulation" style="background-color: var(--brand-accent);">
+    <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+    </svg>
+    <span class="pointer-events-none">Appeler le 06 89 57 75 92</span>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS D'INTERACTIVITÉ (VERROUILLÉS POUR LE SITE PUBLIÉ)             -->
+  <!-- ===================================================================== -->
+  <script>
+    const citiesList = [
+      "Servian", "Abeilhan", "Coulobres", "Espondeilhan", "Bassan",
+      "Boujan-sur-Libron", "Béziers", "Valros", "Tourbes", "Pézenas",
+      "Alignan-du-Vent", "Montblanc", "Lieuran-lès-Béziers", "Nézignan-l'Évêque",
+      "Caux", "Roujan", "Margon", "Pouzolles", "Puissalicon", "Magalas",
+      "Autignac", "Laurens", "Murviel-lès-Béziers", "Thézan-lès-Béziers",
+      "Corneilhan", "Lignan-sur-Orb", "Maraussan", "Cazouls-lès-Béziers",
+      "Agde", "Vias", "Portiragnes", "Villeneuve-lès-Béziers", "Sauvian",
+      "Sérignan", "Valras-Plage", "Cers"
+    ];
+
+    window.addEventListener('DOMContentLoaded', () => {
+      // Affichage des communes de la zone d'intervention
+      const container = document.getElementById('cities-container');
+      if (container) {
+        citiesList.forEach(city => {
+          const span = document.createElement('span');
+          span.className = "inline-flex items-center px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-800 border border-slate-300/80 shadow-2xs";
+          span.textContent = city;
+          container.appendChild(span);
+        });
+      }
+
+      // Fermer le menu mobile si on clique en dehors du header
+      document.addEventListener('click', (e) => {
+        const header = document.getElementById('site-header');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (header && mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          if (!header.contains(e.target)) {
+            closeMobileMenu();
+          }
+        }
+      });
+
+      // Gestion de l'envoi du formulaire (Web3Forms + fallback mailto si la clé n'est pas encore renseignée)
+      const contactForm = document.getElementById('contact-form');
+      const feedback = document.getElementById('form-feedback');
+      const feedbackText = document.getElementById('form-feedback-text');
+      const fallbackMailBtn = document.getElementById('fallback-mailto-btn');
+      const submitBtn = document.getElementById('submit-btn');
+
+      if (contactForm && feedback) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const nom = document.getElementById('input-nom').value.trim();
+          const tel = document.getElementById('input-tel').value.trim();
+          const email = document.getElementById('input-email').value.trim();
+          const prestation = document.getElementById('select-prestation').value;
+          const message = document.getElementById('input-message').value.trim();
+          const accessKey = document.getElementById('web3forms-access-key').value.trim();
+
+          // Construction d'un lien mailto pré-rempli en secours
+          const mailSubject = encodeURIComponent('Demande de devis (' + prestation + ') - ' + nom);
+          const mailBody = encodeURIComponent(
+            'Bonjour Joël,\n\n' +
+            'Nom : ' + nom + '\n' +
+            'Téléphone : ' + tel + '\n' +
+            'Email : ' + email + '\n' +
+            'Prestation souhaitée : ' + prestation + '\n\n' +
+            'Détail de la demande :\n' + message
+          );
+          const preparedMailto = 'mailto:estebejoel@gmail.com?subject=' + mailSubject + '&body=' + mailBody;
+
+          // Si la clé Web3Forms n'a pas encore été remplacée, proposer l'ouverture directe dans la messagerie
+          if (!accessKey || accessKey === 'VOTRE_CLE_WEB3FORMS_ICI') {
+            feedbackText.textContent = 'Votre demande est prête ! Cliquez sur le bouton à droite pour l\'envoyer par e-mail ou appelez le 06 89 57 75 92.';
+            fallbackMailBtn.setAttribute('href', preparedMailto);
+            fallbackMailBtn.classList.remove('hidden');
+            feedback.classList.remove('hidden');
+            return;
+          }
+
+          // Envoi via Web3Forms si la clé est configurée
+          const originalBtnLabel = submitBtn.textContent;
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Envoi en cours...';
+
+          try {
+            const formData = new FormData(contactForm);
+            const response = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              body: formData
+            });
+            const result = await response.json();
+
+            if (result.success) {
+              feedbackText.textContent = 'Merci ! Votre demande a bien été envoyée à Joël Estebe. Vous serez recontacté très rapidement.';
+              fallbackMailBtn.classList.add('hidden');
+              feedback.classList.remove('hidden');
+              contactForm.reset();
+            } else {
+              feedbackText.textContent = 'Une erreur est survenue lors de l\'envoi automatique. Vous pouvez envoyer votre message directement par e-mail :';
+              fallbackMailBtn.setAttribute('href', preparedMailto);
+              fallbackMailBtn.classList.remove('hidden');
+              feedback.classList.remove('hidden');
+            }
+          } catch (err) {
+            feedbackText.textContent = 'Impossible de joindre le serveur d\'envoi. Cliquez ici pour envoyer votre demande par e-mail :';
+            fallbackMailBtn.setAttribute('href', preparedMailto);
+            fallbackMailBtn.classList.remove('hidden');
+            feedback.classList.remove('hidden');
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnLabel;
+          }
+        });
+      }
+    });
+
+    // Déclenchement fiable de l'appel téléphonique vers tel:+33689577592 (mobile & iframe)
+    function triggerPhoneCall(event) {
+      if (event) {
+        event.stopPropagation();
+      }
+      const targetHref = 'tel:+33689577592';
+
+      if (window.self !== window.top) {
+        if (event) event.preventDefault();
+        try {
+          window.top.location.href = targetHref;
+        } catch (err) {
+          window.location.href = targetHref;
+        }
+        return false;
+      }
+      return true;
+    }
+
+    // Déclenchement fiable de l'e-mail vers estebejoel@gmail.com (mobile & iframe)
+    function triggerMailto(event, emailAddress) {
+      if (event) {
+        event.stopPropagation();
+      }
+      const targetHref = 'mailto:' + (emailAddress || 'estebejoel@gmail.com');
+
+      if (window.self !== window.top) {
+        if (event) event.preventDefault();
+        try {
+          window.top.location.href = targetHref;
+        } catch (err) {
+          window.location.href = targetHref;
+        }
+        return false;
+      }
+      return true;
+    }
+
+    // Ouvrir / Fermer le menu mobile (bouton 3 traits)
+    function toggleMobileMenu(event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const mobileMenu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const iconOpen = document.getElementById('burger-icon-open');
+      const iconClose = document.getElementById('burger-icon-close');
+
+      if (!mobileMenu) return;
+      const isHidden = mobileMenu.classList.toggle('hidden');
+
+      if (btn) btn.setAttribute('aria-expanded', String(!isHidden));
+      if (iconOpen && iconClose) {
+        iconOpen.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+      }
+    }
+
+    // Fermer proprement le menu mobile
+    function closeMobileMenu() {
+      const mobileMenu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const iconOpen = document.getElementById('burger-icon-open');
+      const iconClose = document.getElementById('burger-icon-close');
+
+      if (mobileMenu) mobileMenu.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+      if (iconOpen && iconClose) {
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      }
+    }
+
+    // Défilement robuste compatible navigateur standard + iframe Google Sites
+    function smoothScrollToElement(targetEl, blockMode = 'start') {
+      if (!targetEl) return;
+
+      try {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: blockMode });
+      } catch (err) {}
+
+      const headerOffset = 88;
+      const rect = targetEl.getBoundingClientRect();
+      const scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+      const targetPosition = rect.top + scrollTop - headerOffset;
+
+      if (Math.abs(rect.top) > 20) {
+        window.scrollTo({
+          top: Math.max(0, targetPosition),
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    // Navigation depuis le menu mobile vers une section
+    function handleMobileNavSection(targetId, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      closeMobileMenu();
+      setTimeout(() => {
+        navigateToSection(targetId);
+      }, 60);
+    }
+
+    // Navigation depuis le menu mobile vers une prestation précise + surbrillance
+    function handleMobileNavService(serviceId, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      closeMobileMenu();
+      setTimeout(() => {
+        navigateToService(serviceId);
+      }, 60);
+    }
+
+    // Navigation depuis le menu mobile vers le formulaire de devis + focus
+    function handleMobileNavForm(event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      closeMobileMenu();
+      setTimeout(() => {
+        scrollToForm();
+      }, 60);
+    }
+
+    // Navigation fluide vers une section générique
+    function navigateToSection(targetId, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const targetEl = document.getElementById(targetId);
+      if (targetEl) {
+        smoothScrollToElement(targetEl, 'start');
+      }
+    }
+
+    // Défilement fluide direct vers le formulaire de devis/contact + mise en évidence + focus
+    function scrollToForm(event, prestationOption) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+
+      const formAnchor = document.getElementById('formulaire-contact');
+      const formBox = document.getElementById('form-card-box');
+      const selectEl = document.getElementById('select-prestation');
+      const firstInput = document.getElementById('input-nom');
+
+      if (prestationOption && selectEl) {
+        selectEl.value = prestationOption;
+      }
+
+      if (formAnchor) {
+        smoothScrollToElement(formAnchor, 'center');
+      }
+
+      if (formBox) {
+        formBox.classList.add('service-highlight');
+        setTimeout(() => {
+          formBox.classList.remove('service-highlight');
+        }, 2200);
+      }
+
+      if (firstInput) {
+        setTimeout(() => {
+          firstInput.focus({ preventScroll: true });
+        }, 650);
+      }
+    }
+
+    // Navigation fluide + mise en évidence de la prestation cliquée
+    function navigateToService(targetId, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+
+      const targetEl = document.getElementById(targetId);
+      if (!targetEl) return;
+
+      smoothScrollToElement(targetEl, 'center');
+
+      document.querySelectorAll('.service-highlight').forEach(el => {
+        el.classList.remove('service-highlight');
+      });
+
+      targetEl.classList.add('service-highlight');
+      setTimeout(() => {
+        targetEl.classList.remove('service-highlight');
+      }, 2200);
+    }
+  </script>
+</body>
+</html>
