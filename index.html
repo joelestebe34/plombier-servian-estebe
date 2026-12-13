@@ -669,7 +669,7 @@
                 <p class="text-xs sm:text-sm text-slate-600 mt-1">Remplissez le formulaire ci-dessous, réponse rapide garantie.</p>
               </div>
 
-              <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-5">
                 <input type="hidden" name="access_key" id="web3forms-access-key" value="892ca6fd-a39d-4091-a2de-2c2e9625a935" />
                 <input type="hidden" name="subject" value="Nouvelle demande de devis - Site ESTEBE Joël" />
                 <input type="hidden" name="from_name" value="Site Web ESTEBE Joël" />
@@ -705,10 +705,14 @@
                 </div>
 
                 <div>
-                  <label for="input-message" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Détail de la demande *</label>
-                  <textarea id="input-message" name="Message" rows="4" required placeholder="Décrivez votre besoin, votre commune et vos disponibilités..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors"></textarea>
+                  <label for="input-ville" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Ville *</label>
+                  <input id="input-ville" name="Ville" type="text" required placeholder="Votre commune (ex. Servian, Béziers...)" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors" />
                 </div>
 
+                <div>
+                  <label for="input-message" class="block text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">Détail de la demande *</label>
+                  <textarea id="input-message" name="Message" rows="4" required placeholder="Décrivez votre besoin et vos disponibilités..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-orange-500 focus:bg-white transition-colors"></textarea>
+                </div>
                 <button id="submit-btn" type="submit" class="w-full py-4 rounded-xl text-white font-extrabold text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 cursor-pointer" style="background-color: var(--brand-accent);">
                   Envoyer ma demande de devis
                 </button>
